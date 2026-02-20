@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SNP Job Portal | Founded by Mr. Snehashis Patra</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="dark-theme">
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="logo">
+                <i data-lucide="zap" class="icon-primary"></i>
+                <span>SNP <b>Job Portal</b></span>
+            </div>
+            <div class="founder-credit">
+                Founded by <b>Mr. Snehashis Patra</b>
+            </div>
+            <nav>
+                <a href="#jobs" class="nav-item active" data-view="jobs">
+                    <i data-lucide="briefcase"></i> Job Portal
+                </a>
+                <a href="#prep" class="nav-item" data-view="prep">
+                    <i data-lucide="book-open"></i> Preparation
+                </a>
+                <a href="#companies" class="nav-item" data-view="companies">
+                    <i data-lucide="building-2"></i> Companies
+                </a>
+                <a href="#dsa" class="nav-item" data-view="dsa">
+                    <i data-lucide="code-2"></i> DSA Prep
+                </a>
+            </nav>
+            <div class="sidebar-footer">
+                <div class="user-profile">
+                    <div class="avatar">S</div>
+                    <div class="user-info">
+                        <span class="name">Guest User</span>
+                        <span class="status">Prepping...</span>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <main class="content">
+            <header class="top-bar">
+                <div class="search-container">
+                    <i data-lucide="search"></i>
+                    <input type="text" placeholder="Search for jobs, topics, or companies..." id="global-search">
+                </div>
+                <div class="top-actions">
+                    <button class="btn-icon"><i data-lucide="bell"></i></button>
+                    <button class="btn-primary">Daily Challenge</button>
+                </div>
+            </header>
+
+            <div id="view-container" class="view-container">
+                <!-- Dynamic Content Hydrated Here -->
+            </div>
+        </main>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
